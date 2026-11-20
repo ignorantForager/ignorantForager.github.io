@@ -5,6 +5,7 @@ layout: books
 
 2026
 ---------------
+[This Inevitable Ruin](https://app.thestorygraph.com/books/380e550a-685f-4641-b1fd-e230e7f6451d) by Matt Dinniman (4 stars)
 [The Eye of the Bedlam Bride](https://app.thestorygraph.com/books/4984c474-0cb8-48fd-a491-27dd8649b1ff) by Matt Dinniman (4 stars)
 [The Butcher's Masquerade](https://app.thestorygraph.com/books/013309c2-b0f6-4de4-b95f-a88f161ffdf6) by Matt Dinniman (4 stars)
 [The Gate of the Feral Gods](https://app.thestorygraph.com/books/8157d1b8-3946-4417-a3a8-42de7968c7cf) by Matt Dinniman (4 stars)
