@@ -5,6 +5,7 @@ layout: books
 
 2026
 ---------------
+[A Parade of Horribles](https://app.thestorygraph.com/books/47c1045c-39c0-43e3-a6e8-a80e0539e5cd) by Matt Dinniman (4 stars)
 [This Inevitable Ruin](https://app.thestorygraph.com/books/380e550a-685f-4641-b1fd-e230e7f6451d) by Matt Dinniman (4 stars)
 [The Eye of the Bedlam Bride](https://app.thestorygraph.com/books/4984c474-0cb8-48fd-a491-27dd8649b1ff) by Matt Dinniman (4 stars)
 [The Butcher's Masquerade](https://app.thestorygraph.com/books/013309c2-b0f6-4de4-b95f-a88f161ffdf6) by Matt Dinniman (4 stars)
@@ -17,14 +18,14 @@ layout: books
 [The Song of Achilles](https://app.thestorygraph.com/books/7e020018-45d4-40a2-9787-c385f5d930a6) by Madeline Miller (4.0 stars)
 [Hexed](https://app.thestorygraph.com/books/2c8bc2df-d40e-412c-9feb-47c46bd2837f) by Kevin Hearne (4.5 stars)
 [Hounded](https://app.thestorygraph.com/books/3a662956-3004-4509-92d0-d79ed5d02ac5) by Kevin Hearne (4.75 stars)
-[Carl's Doomsday Scenario](https://app.thestorygraph.com/books/8a786e89-8d14-4fdd-a894-301c4aff6a34) by Matt Dinnimin (4.5 stars)
+[Carl's Doomsday Scenario](https://app.thestorygraph.com/books/8a786e89-8d14-4fdd-a894-301c4aff6a34) by Matt Dinniman (4.5 stars)
 [My Big Goblin Space Program 3](https://app.thestorygraph.com/books/070b3ec0-6609-42fa-9651-464323b066bf) by Scott Warren (4.5 stars)
 [My Big Goblin Space Program 2](https://app.thestorygraph.com/books/e5b51cc7-ad6a-4df8-b101-6b335f136cca) by Scott Warren (4.5 stars)
 [Demon in White](https://app.thestorygraph.com/books/aaf2c24e-d08c-407d-a427-3ed5c1970f74) by Christopher Ruocchio (4 stars)
 [Howling Dark](https://app.thestorygraph.com/books/40071f88-e2e5-4c3f-8a8b-b9b4a7ce10a0) by Christopher Ruocchio (3.5 stars)
 [Lonely Castle in the Mirror](https://app.thestorygraph.com/books/2099c9a9-be07-4d98-8f00-f46726c5d786) by Mizuki Tsujimura (3.5 stars)
 [Of Monsters and Mainframes](https://app.thestorygraph.com/books/53b589dd-0790-47fd-b1de-afc8d4ae841f) by Barbara Truelove (4.5 stars)
-[Distilled Maqic](https://app.thestorygraph.com/books/ce4129e0-91c1-4ffe-90e3-c330b1f8b8bd) by Alex Peachy (2.5 stars)
+[Distilled Magic](https://app.thestorygraph.com/books/ce4129e0-91c1-4ffe-90e3-c330b1f8b8bd) by Alex Peachy (2.5 stars)
 [Blood Over Bright Haven](https://app.thestorygraph.com/books/f112bcde-50f9-4382-ba06-a3d762265278) by M.L Wang(4.75 stars)
 [Old Man's War](https://app.thestorygraph.com/books/332929c6-7b62-4bc6-869b-0d775958d1d6) by John Scalzi(4.5 stars)
 [The Starless Sea](https://app.thestorygraph.com/books/a36fc31d-e368-4cee-8630-4c5c65ead73f) by Erin Morgenstern (5 Stars)
