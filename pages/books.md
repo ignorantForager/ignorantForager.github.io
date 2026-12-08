@@ -108,7 +108,7 @@ The Farthest Shore by Ursula K. Le Guin
 The Adventures of Amina Al-Sirafi by Shannon Chakraborty
 Fourth Wing by Rebecca Yarros
 The Mountain in the Sea by Ray Nayler
-The Millionaire Next Dor: The Surprising Secrets of America's Wealthy by William D. Danko, Thomas J. Stanley
+The Millionaire Next Door: The Surprising Secrets of America's Wealthy by William D. Danko, Thomas J. Stanley
 Legends & Lattes by Travis Baldree
 The Burning God by R.F. Kuang
 The Kaiju Preservation Society by John Scalzi
